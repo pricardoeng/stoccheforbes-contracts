@@ -1,0 +1,7 @@
+Serving HTTP on port 8000 with SQLite backend
+[DEBUG] Iniciando processamento do contrato #12: test_contract.pdf (User: 1)127.0.0.1 - - [26/Feb/2026 23:38:02] "POST /api/upload HTTP/1.1" 200 -
+
+[DEBUG] Conteúdo Base64 decodificado. Tamanho: 518 bytes
+[DEBUG] Enviando POST para: https://gupy2.app.n8n.cloud/webhook-test/contracts/upload
+[DEBUG] Erro HTTP do n8n (Status 404): {"code":404,"message":"The requested webhook \"contracts/upload\" is not registered.","hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)"}
+[DEBUG] Erro crítico no processo n8n: n8n HTTP Error 404: {"code":404,"message":"The requested webhook \"contracts/upload\" is not registered.","hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)"}
